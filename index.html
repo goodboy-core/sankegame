@@ -1,29 +1,133 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CREMAD Snake Game</title>
+    <meta name="theme-color" content="#080d0b">
+    <title>CREMAD SNAKE | Arcade</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="game-container">
-        <h1>🐍 CREMAD SNAKE</h1>
+    <div class="arcade">
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-icon">▣</span>
+                CREMAD<span class="brand-accent">.</span>
+            </div>
+            <div class="live-status">
+                <span class="status-dot"></span>
+                ARCADE MODE
+            </div>
+        </header>
 
-        <div class="score-board">
-            Score: <span id="score">0</span>
-        </div>
+        <main>
+            <section class="game-heading">
+                <p class="eyebrow">THE CLASSIC ARCADE EXPERIENCE</p>
+                <h1>SNAKE<span> GAME</span></h1>
+                <p class="subtitle">Eat. Grow. Survive. Beat your high score.</p>
+            </section>
 
-        <canvas id="game-board" width="400" height="400"></canvas>
+            <section class="game-layout">
 
-        <p id="message">Press Start to Play!</p>
+                <div class="game-panel">
+                    <div class="panel-top">
+                        <span>PLAYER 01</span>
+                        <span class="game-status" id="game-status">READY</span>
+                    </div>
 
-        <button id="start-button">Start Game</button>
+                    <div class="scoreboard">
+                        <div class="score-box">
+                            <span class="score-label">SCORE</span>
+                            <strong id="score">000</strong>
+                        </div>
+                        <div class="score-box best-box">
+                            <span class="score-label">BEST</span>
+                            <strong id="best-score">000</strong>
+                        </div>
+                    </div>
 
-        <p class="instructions">
-            Use Arrow Keys to move the snake.
-        </p>
+                    <div class="board-wrapper">
+                        <canvas id="game-board" width="400" height="400"></canvas>
+
+                        <div class="game-overlay" id="game-overlay">
+                            <div class="overlay-content">
+                                <div class="overlay-icon" id="overlay-icon">🐍</div>
+                                <h2 id="overlay-title">READY PLAYER?</h2>
+                                <p id="overlay-message">
+                                    Your arcade adventure starts here.
+                                </p>
+                                <button class="primary-button" id="start-button">
+                                    ▶ START GAME
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="board-footer">
+                        <span><i class="legend-dot snake-dot"></i> SNAKE</span>
+                        <span><i class="legend-dot food-dot"></i> FOOD</span>
+                        <span>GRID: 20 × 20</span>
+                    </div>
+                </div>
+
+                <aside class="side-panel">
+                    <div class="info-card">
+                        <span class="card-kicker">YOUR MISSION</span>
+                        <h3>Get the highest score!</h3>
+                        <p>Eat the glowing food, grow your snake and avoid hitting walls or yourself.</p>
+                    </div>
+
+                    <div class="info-card controls-card">
+                        <span class="card-kicker">CONTROLS</span>
+                        <div class="key-row">
+                            <span>MOVE</span>
+                            <span class="key">ARROW KEYS</span>
+                        </div>
+                        <div class="key-row">
+                            <span>PAUSE</span>
+                            <span class="key">SPACE</span>
+                        </div>
+                        <div class="key-row">
+                            <span>RESTART</span>
+                            <span class="key">R</span>
+                        </div>
+                        <p class="mobile-hint">On mobile? Use the touch controls below!</p>
+                    </div>
+
+                    <div class="info-card">
+                        <span class="card-kicker">ARCADE TIP</span>
+                        <p class="tip-text">Plan your moves ahead. Your snake gets faster as your score increases!</p>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="mobile-controls" aria-label="Mobile game controls">
+                <p class="controls-title">TOUCH CONTROLS</p>
+                <button class="direction up" id="up" aria-label="Move up">▲</button>
+                <div class="horizontal-controls">
+                    <button class="direction" id="left" aria-label="Move left">◀</button>
+                    <button class="direction" id="down" aria-label="Move down">▼</button>
+                    <button class="direction" id="right" aria-label="Move right">▶</button>
+                </div>
+                <div class="mobile-actions">
+                    <button class="secondary-button" id="pause-button">Ⅱ PAUSE</button>
+                    <button class="secondary-button" id="restart-button">↻ RESTART</button>
+                </div>
+            </section>
+
+            <section class="desktop-actions">
+                <button class="secondary-button" id="desktop-pause">Ⅱ PAUSE</button>
+                <button class="secondary-button" id="desktop-restart">↻ RESTART</button>
+            </section>
+        </main>
+
+        <footer>
+            <span>CREMAD ARCADE</span>
+            <span>BUILT FOR THE LOVE OF CLASSIC GAMES</span>
+            <span>© 2026</span>
+        </footer>
     </div>
 
     <script src="game.js"></script>
