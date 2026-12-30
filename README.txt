@@ -1,5 +1,8 @@
 # CREMAD Snake Game 🐍
 
+## 🎮 Game Preview
+![CREMAD Snake Game](snake-game.png)
+
 play on https://goodboy-core.github.io/sankegame/
 
 A classic Snake game built using HTML, CSS, and JavaScript.
