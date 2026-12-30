@@ -28,4 +28,4 @@ A classic Snake game built using HTML, CSS, and JavaScript.
 - JavaScript
 
 ## Developer
-CREMAD
+PavanLion (CREMAD)
